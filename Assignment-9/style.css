@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+}
+
+.container {
+  position: relative;
+  height: 100vh;
+  background: #111;
+}
+.box {
+  position: absolute;
+  top: 40%;
+  width: 300px;
+  height: 300px;
+  transform: translateY(-50%);
+}
+.box-1 {
+  background: rgb(24, 222, 21);
+  left: 0px;
+  animation: fromLeft 3s ease-out forwards;
+}
+
+.box-2 {
+  background: rgb(228, 239, 17);
+  right: 0px;
+  animation: fromRight 3s ease-out forwards;
+}
+
+@keyframes fromLeft {
+  to {
+    left: calc(50% - 150px);
+    background-color: aqua;
+  }
+}
+
+@keyframes fromRight {
+  to {
+    right: calc(50% - 150px);
+    background-color: aqua;
+  }
+}

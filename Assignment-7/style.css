@@ -1,0 +1,13 @@
+.box {
+  height: 250px;
+  width: 250px;
+  border-radius: 15px;
+  background-color: #ec1616;
+  box-shadow: 
+    10px 0px 0px rgba(230, 195, 14, 0.89),
+    20px 0px 0px #3559c3,
+    30px 0px 0px #6bcb77,
+    40px 0 0px rgba(250, 106, 6, 0.56),
+    50px 0px 0px #9d4edd,
+    60px 0px 0px #24ffcd;
+}
